@@ -1,0 +1,72 @@
+\hypertarget{cards_8c}{}\doxysection{src/logic/card/cards.c File Reference}
+\label{cards_8c}\index{src/logic/card/cards.c@{src/logic/card/cards.c}}
+
+
+Implementation of deck utilities and card effects.  
+
+
+{\ttfamily \#include $<$stdio.\+h$>$}\newline
+{\ttfamily \#include $<$stdlib.\+h$>$}\newline
+{\ttfamily \#include $<$stdbool.\+h$>$}\newline
+{\ttfamily \#include \char`\"{}cards.\+h\char`\"{}}\newline
+{\ttfamily \#include \char`\"{}./../player/players.\+h\char`\"{}}\newline
+{\ttfamily \#include \char`\"{}./../../custom\+Colors.\+h\char`\"{}}\newline
+Include dependency graph for cards.\+c\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{cards_8c__incl}
+\end{center}
+\end{figure}
+\doxysubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{cards_8c_a2b0f498d629cdbbecf8c492ba5c1f582}{deck\+\_\+shuffle}} (int $\ast$\mbox{\hyperlink{cards_8h_a4b668ecec31c6ec44d2cc42d08cc0d36}{deck}})
+\item 
+void \mbox{\hyperlink{cards_8c_a8466159ec11189e1a05dd4a4aeb11707}{print\+\_\+card}} (int $\ast$card)
+\item 
+void \mbox{\hyperlink{cards_8c_ab94bf0d0595fe7cb820d84c41bab42d0}{apply\+\_\+effect}} (struct \mbox{\hyperlink{structplayer}{player}} $\ast$person, int $\ast$card, int $\ast$lifes\+\_\+on\+\_\+field)
+\item 
+void \mbox{\hyperlink{cards_8c_a5c0fe279f60f22db3301896d6c7902f8}{print\+\_\+info\+\_\+card}} (int $\ast$card)
+\item 
+void \mbox{\hyperlink{cards_8c_a0039ed72642d54cbd81b2350180b6716}{give\+\_\+cards}} (struct \mbox{\hyperlink{structplayer}{player}} $\ast$head, int $\ast$\mbox{\hyperlink{cards_8h_a4b668ecec31c6ec44d2cc42d08cc0d36}{deck}})
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Implementation of deck utilities and card effects. 
+
+
+
+\doxysubsection{Function Documentation}
+\mbox{\Hypertarget{cards_8c_ab94bf0d0595fe7cb820d84c41bab42d0}\label{cards_8c_ab94bf0d0595fe7cb820d84c41bab42d0}} 
+\index{cards.c@{cards.c}!apply\_effect@{apply\_effect}}
+\index{apply\_effect@{apply\_effect}!cards.c@{cards.c}}
+\doxysubsubsection{\texorpdfstring{apply\_effect()}{apply\_effect()}}
+{\footnotesize\ttfamily void apply\+\_\+effect (\begin{DoxyParamCaption}\item[{struct \mbox{\hyperlink{structplayer}{player}} $\ast$}]{person,  }\item[{int $\ast$}]{card,  }\item[{int $\ast$}]{lifes\+\_\+on\+\_\+field }\end{DoxyParamCaption})}
+
+\mbox{\Hypertarget{cards_8c_a2b0f498d629cdbbecf8c492ba5c1f582}\label{cards_8c_a2b0f498d629cdbbecf8c492ba5c1f582}} 
+\index{cards.c@{cards.c}!deck\_shuffle@{deck\_shuffle}}
+\index{deck\_shuffle@{deck\_shuffle}!cards.c@{cards.c}}
+\doxysubsubsection{\texorpdfstring{deck\_shuffle()}{deck\_shuffle()}}
+{\footnotesize\ttfamily void deck\+\_\+shuffle (\begin{DoxyParamCaption}\item[{int $\ast$}]{deck }\end{DoxyParamCaption})}
+
+\mbox{\Hypertarget{cards_8c_a0039ed72642d54cbd81b2350180b6716}\label{cards_8c_a0039ed72642d54cbd81b2350180b6716}} 
+\index{cards.c@{cards.c}!give\_cards@{give\_cards}}
+\index{give\_cards@{give\_cards}!cards.c@{cards.c}}
+\doxysubsubsection{\texorpdfstring{give\_cards()}{give\_cards()}}
+{\footnotesize\ttfamily void give\+\_\+cards (\begin{DoxyParamCaption}\item[{struct \mbox{\hyperlink{structplayer}{player}} $\ast$}]{head,  }\item[{int $\ast$}]{deck }\end{DoxyParamCaption})}
+
+\mbox{\Hypertarget{cards_8c_a8466159ec11189e1a05dd4a4aeb11707}\label{cards_8c_a8466159ec11189e1a05dd4a4aeb11707}} 
+\index{cards.c@{cards.c}!print\_card@{print\_card}}
+\index{print\_card@{print\_card}!cards.c@{cards.c}}
+\doxysubsubsection{\texorpdfstring{print\_card()}{print\_card()}}
+{\footnotesize\ttfamily void print\+\_\+card (\begin{DoxyParamCaption}\item[{int $\ast$}]{card }\end{DoxyParamCaption})}
+
+\mbox{\Hypertarget{cards_8c_a5c0fe279f60f22db3301896d6c7902f8}\label{cards_8c_a5c0fe279f60f22db3301896d6c7902f8}} 
+\index{cards.c@{cards.c}!print\_info\_card@{print\_info\_card}}
+\index{print\_info\_card@{print\_info\_card}!cards.c@{cards.c}}
+\doxysubsubsection{\texorpdfstring{print\_info\_card()}{print\_info\_card()}}
+{\footnotesize\ttfamily void print\+\_\+info\+\_\+card (\begin{DoxyParamCaption}\item[{int $\ast$}]{card }\end{DoxyParamCaption})}
+

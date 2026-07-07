@@ -1,0 +1,103 @@
+\hypertarget{cards_8h}{}\doxysection{src/logic/card/cards.h File Reference}
+\label{cards_8h}\index{src/logic/card/cards.h@{src/logic/card/cards.h}}
+
+
+Deck utilities, card I/O and in‑game effects.  
+
+
+{\ttfamily \#include \char`\"{}./../player/players.\+h\char`\"{}}\newline
+Include dependency graph for cards.\+h\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=199pt]{cards_8h__incl}
+\end{center}
+\end{figure}
+This graph shows which files directly or indirectly include this file\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{cards_8h__dep__incl}
+\end{center}
+\end{figure}
+\doxysubsection*{Macros}
+\begin{DoxyCompactItemize}
+\item 
+\#define \mbox{\hyperlink{cards_8h_ab48a679225d82ec51e09e62d14313b34}{DECK\+\_\+\+SIZE}}~40
+\end{DoxyCompactItemize}
+\doxysubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{cards_8h_a12072d8d1bf456d4d456ff2b8c37f11e}{deck\+\_\+shuffle}} (int $\ast$)
+\item 
+void \mbox{\hyperlink{cards_8h_a11b47031914c07b11a0f9255f4a335aa}{print\+\_\+card}} (int $\ast$)
+\item 
+void \mbox{\hyperlink{cards_8h_a13a6d794cf292038f3639798f9e96fdd}{apply\+\_\+effect}} (struct \mbox{\hyperlink{structplayer}{player}} $\ast$, int $\ast$, int $\ast$)
+\item 
+void \mbox{\hyperlink{cards_8h_a15989668bc454344e1f5aed9fa873c3c}{print\+\_\+info\+\_\+card}} (int $\ast$)
+\item 
+void \mbox{\hyperlink{cards_8h_a3b7f58ed4290a0126c1daa7be9259ee8}{give\+\_\+cards}} (struct \mbox{\hyperlink{structplayer}{player}} $\ast$, int $\ast$)
+\end{DoxyCompactItemize}
+\doxysubsection*{Variables}
+\begin{DoxyCompactItemize}
+\item 
+struct card $\ast$ \mbox{\hyperlink{cards_8h_a4b668ecec31c6ec44d2cc42d08cc0d36}{deck}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Deck utilities, card I/O and in‑game effects. 
+
+
+
+\doxysubsection{Macro Definition Documentation}
+\mbox{\Hypertarget{cards_8h_ab48a679225d82ec51e09e62d14313b34}\label{cards_8h_ab48a679225d82ec51e09e62d14313b34}} 
+\index{cards.h@{cards.h}!DECK\_SIZE@{DECK\_SIZE}}
+\index{DECK\_SIZE@{DECK\_SIZE}!cards.h@{cards.h}}
+\doxysubsubsection{\texorpdfstring{DECK\_SIZE}{DECK\_SIZE}}
+{\footnotesize\ttfamily \#define DECK\+\_\+\+SIZE~40}
+
+
+
+\doxysubsection{Function Documentation}
+\mbox{\Hypertarget{cards_8h_a13a6d794cf292038f3639798f9e96fdd}\label{cards_8h_a13a6d794cf292038f3639798f9e96fdd}} 
+\index{cards.h@{cards.h}!apply\_effect@{apply\_effect}}
+\index{apply\_effect@{apply\_effect}!cards.h@{cards.h}}
+\doxysubsubsection{\texorpdfstring{apply\_effect()}{apply\_effect()}}
+{\footnotesize\ttfamily void apply\+\_\+effect (\begin{DoxyParamCaption}\item[{struct \mbox{\hyperlink{structplayer}{player}} $\ast$}]{person,  }\item[{int $\ast$}]{card,  }\item[{int $\ast$}]{lifes\+\_\+on\+\_\+field }\end{DoxyParamCaption})}
+
+\mbox{\Hypertarget{cards_8h_a12072d8d1bf456d4d456ff2b8c37f11e}\label{cards_8h_a12072d8d1bf456d4d456ff2b8c37f11e}} 
+\index{cards.h@{cards.h}!deck\_shuffle@{deck\_shuffle}}
+\index{deck\_shuffle@{deck\_shuffle}!cards.h@{cards.h}}
+\doxysubsubsection{\texorpdfstring{deck\_shuffle()}{deck\_shuffle()}}
+{\footnotesize\ttfamily void deck\+\_\+shuffle (\begin{DoxyParamCaption}\item[{int $\ast$}]{deck }\end{DoxyParamCaption})}
+
+\mbox{\Hypertarget{cards_8h_a3b7f58ed4290a0126c1daa7be9259ee8}\label{cards_8h_a3b7f58ed4290a0126c1daa7be9259ee8}} 
+\index{cards.h@{cards.h}!give\_cards@{give\_cards}}
+\index{give\_cards@{give\_cards}!cards.h@{cards.h}}
+\doxysubsubsection{\texorpdfstring{give\_cards()}{give\_cards()}}
+{\footnotesize\ttfamily void give\+\_\+cards (\begin{DoxyParamCaption}\item[{struct \mbox{\hyperlink{structplayer}{player}} $\ast$}]{head,  }\item[{int $\ast$}]{deck }\end{DoxyParamCaption})}
+
+\mbox{\Hypertarget{cards_8h_a11b47031914c07b11a0f9255f4a335aa}\label{cards_8h_a11b47031914c07b11a0f9255f4a335aa}} 
+\index{cards.h@{cards.h}!print\_card@{print\_card}}
+\index{print\_card@{print\_card}!cards.h@{cards.h}}
+\doxysubsubsection{\texorpdfstring{print\_card()}{print\_card()}}
+{\footnotesize\ttfamily void print\+\_\+card (\begin{DoxyParamCaption}\item[{int $\ast$}]{card }\end{DoxyParamCaption})}
+
+\mbox{\Hypertarget{cards_8h_a15989668bc454344e1f5aed9fa873c3c}\label{cards_8h_a15989668bc454344e1f5aed9fa873c3c}} 
+\index{cards.h@{cards.h}!print\_info\_card@{print\_info\_card}}
+\index{print\_info\_card@{print\_info\_card}!cards.h@{cards.h}}
+\doxysubsubsection{\texorpdfstring{print\_info\_card()}{print\_info\_card()}}
+{\footnotesize\ttfamily void print\+\_\+info\+\_\+card (\begin{DoxyParamCaption}\item[{int $\ast$}]{card }\end{DoxyParamCaption})}
+
+
+
+\doxysubsection{Variable Documentation}
+\mbox{\Hypertarget{cards_8h_a4b668ecec31c6ec44d2cc42d08cc0d36}\label{cards_8h_a4b668ecec31c6ec44d2cc42d08cc0d36}} 
+\index{cards.h@{cards.h}!deck@{deck}}
+\index{deck@{deck}!cards.h@{cards.h}}
+\doxysubsubsection{\texorpdfstring{deck}{deck}}
+{\footnotesize\ttfamily struct card$\ast$ deck\hspace{0.3cm}{\ttfamily [extern]}}
+

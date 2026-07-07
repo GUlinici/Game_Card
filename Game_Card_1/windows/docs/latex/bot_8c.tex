@@ -1,0 +1,84 @@
+\hypertarget{bot_8c}{}\doxysection{src/logic/bot/bot.c File Reference}
+\label{bot_8c}\index{src/logic/bot/bot.c@{src/logic/bot/bot.c}}
+
+
+Simple rule-\/based AI for deciding whether to play the covered card.  
+
+
+{\ttfamily \#include $<$stdio.\+h$>$}\newline
+{\ttfamily \#include $<$time.\+h$>$}\newline
+{\ttfamily \#include $<$stdlib.\+h$>$}\newline
+{\ttfamily \#include $<$stdbool.\+h$>$}\newline
+{\ttfamily \#include \char`\"{}./bot.\+h\char`\"{}}\newline
+{\ttfamily \#include \char`\"{}./../player/players.\+h\char`\"{}}\newline
+Include dependency graph for bot.\+c\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{bot_8c__incl}
+\end{center}
+\end{figure}
+\doxysubsection*{Macros}
+\begin{DoxyCompactItemize}
+\item 
+\#define \mbox{\hyperlink{bot_8c_ab1ef575f383e20609d2e3481146dae1f}{gioca}}~true
+\item 
+\#define \mbox{\hyperlink{bot_8c_afc6012284f64249007e4f6b3cfc0c78d}{Non\+\_\+gioca}}~false
+\end{DoxyCompactItemize}
+\doxysubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+bool \mbox{\hyperlink{bot_8c_a89f05c37a37c64d6dd04ac5af6a169f4}{bot\+Think}} (int $\ast$card, int $\ast$difficulty, int $\ast$bot\+Hp, int $\ast$lifes\+\_\+on\+\_\+field)
+\begin{DoxyCompactList}\small\item\em Decides whether a bot should reveal/activate its covered card. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Simple rule-\/based AI for deciding whether to play the covered card. 
+
+
+
+\doxysubsection{Macro Definition Documentation}
+\mbox{\Hypertarget{bot_8c_ab1ef575f383e20609d2e3481146dae1f}\label{bot_8c_ab1ef575f383e20609d2e3481146dae1f}} 
+\index{bot.c@{bot.c}!gioca@{gioca}}
+\index{gioca@{gioca}!bot.c@{bot.c}}
+\doxysubsubsection{\texorpdfstring{gioca}{gioca}}
+{\footnotesize\ttfamily \#define gioca~true}
+
+\mbox{\Hypertarget{bot_8c_afc6012284f64249007e4f6b3cfc0c78d}\label{bot_8c_afc6012284f64249007e4f6b3cfc0c78d}} 
+\index{bot.c@{bot.c}!Non\_gioca@{Non\_gioca}}
+\index{Non\_gioca@{Non\_gioca}!bot.c@{bot.c}}
+\doxysubsubsection{\texorpdfstring{Non\_gioca}{Non\_gioca}}
+{\footnotesize\ttfamily \#define Non\+\_\+gioca~false}
+
+
+
+\doxysubsection{Function Documentation}
+\mbox{\Hypertarget{bot_8c_a89f05c37a37c64d6dd04ac5af6a169f4}\label{bot_8c_a89f05c37a37c64d6dd04ac5af6a169f4}} 
+\index{bot.c@{bot.c}!botThink@{botThink}}
+\index{botThink@{botThink}!bot.c@{bot.c}}
+\doxysubsubsection{\texorpdfstring{botThink()}{botThink()}}
+{\footnotesize\ttfamily bool bot\+Think (\begin{DoxyParamCaption}\item[{int $\ast$}]{card,  }\item[{int $\ast$}]{difficulty,  }\item[{int $\ast$}]{bot\+Hp,  }\item[{int $\ast$}]{lifes\+\_\+on\+\_\+field }\end{DoxyParamCaption})}
+
+
+
+Decides whether a bot should reveal/activate its covered card. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em card} & Pointer to covered card value. \\
+\hline
+{\em difficulty} & Pointer to bot difficulty (EASY/\+NORMAL/\+HARD). \\
+\hline
+{\em bot\+Hp} & Pointer to bot current life total. \\
+\hline
+{\em lifes\+\_\+on\+\_\+field} & Pointer to shared life points on the table.\\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyRetVals}{Return values}
+{\em true} & The bot will activate the card. \\
+\hline
+{\em false} & The bot keeps the card covered. \\
+\hline
+\end{DoxyRetVals}

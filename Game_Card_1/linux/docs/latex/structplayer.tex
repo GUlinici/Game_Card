@@ -1,0 +1,131 @@
+\hypertarget{structplayer}{}\doxysection{player Struct Reference}
+\label{structplayer}\index{player@{player}}
+
+
+Doubly linked circular‑list node representing either a human player or a bot.  
+
+
+
+
+{\ttfamily \#include $<$players.\+h$>$}
+
+
+
+Collaboration diagram for player\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=170pt]{structplayer__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+char \mbox{\hyperlink{structplayer_adaa14d69b818134c118850afcbc2db2e}{name}} \mbox{[}16\mbox{]}
+\item 
+int \mbox{\hyperlink{structplayer_a6f236b2ceed52b439507ab4019a714a0}{lifes}}
+\item 
+int \mbox{\hyperlink{structplayer_aa32328a3745efcd7489fb9dd36c2cfb4}{type}}
+\item 
+int \mbox{\hyperlink{structplayer_aebd5c83f2e00fab98aed6091f9527182}{difficulty}}
+\item 
+bool \mbox{\hyperlink{structplayer_a2e6622705bb94663c71e8ee7ccb51b0a}{covered\+\_\+revealed}}
+\item 
+bool \mbox{\hyperlink{structplayer_a4dca89873ded5e0e054ef019d3d4d6ec}{must\+\_\+be\+\_\+revealed}}
+\item 
+bool \mbox{\hyperlink{structplayer_a57255674a07f3c6019205671710168fe}{already\+\_\+played}}
+\item 
+int \mbox{\hyperlink{structplayer_ab8f05b40a91e3cfc5458b09eb79594cb}{covered}}
+\item 
+int \mbox{\hyperlink{structplayer_a25d980d42d8d022f1bc44f016daff8b7}{uncovered}}
+\item 
+struct \mbox{\hyperlink{structplayer}{player}} $\ast$ \mbox{\hyperlink{structplayer_a676b374894a8d78457084e4b2f5feb32}{next}}
+\item 
+struct \mbox{\hyperlink{structplayer}{player}} $\ast$ \mbox{\hyperlink{structplayer_a17d8ea0a3d3497d5207024fe4e6c885e}{prev}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Doubly linked circular‑list node representing either a human player or a bot. 
+
+\doxysubsection{Member Data Documentation}
+\mbox{\Hypertarget{structplayer_a57255674a07f3c6019205671710168fe}\label{structplayer_a57255674a07f3c6019205671710168fe}} 
+\index{player@{player}!already\_played@{already\_played}}
+\index{already\_played@{already\_played}!player@{player}}
+\doxysubsubsection{\texorpdfstring{already\_played}{already\_played}}
+{\footnotesize\ttfamily bool player\+::already\+\_\+played}
+
+Prevents multiple activations within one round. \mbox{\Hypertarget{structplayer_ab8f05b40a91e3cfc5458b09eb79594cb}\label{structplayer_ab8f05b40a91e3cfc5458b09eb79594cb}} 
+\index{player@{player}!covered@{covered}}
+\index{covered@{covered}!player@{player}}
+\doxysubsubsection{\texorpdfstring{covered}{covered}}
+{\footnotesize\ttfamily int player\+::covered}
+
+Encoded {\itshape covered} card. ~\newline
+ \mbox{\Hypertarget{structplayer_a2e6622705bb94663c71e8ee7ccb51b0a}\label{structplayer_a2e6622705bb94663c71e8ee7ccb51b0a}} 
+\index{player@{player}!covered\_revealed@{covered\_revealed}}
+\index{covered\_revealed@{covered\_revealed}!player@{player}}
+\doxysubsubsection{\texorpdfstring{covered\_revealed}{covered\_revealed}}
+{\footnotesize\ttfamily bool player\+::covered\+\_\+revealed}
+
+{\ttfamily true} if the covered card has been revealed. ~\newline
+ \mbox{\Hypertarget{structplayer_aebd5c83f2e00fab98aed6091f9527182}\label{structplayer_aebd5c83f2e00fab98aed6091f9527182}} 
+\index{player@{player}!difficulty@{difficulty}}
+\index{difficulty@{difficulty}!player@{player}}
+\doxysubsubsection{\texorpdfstring{difficulty}{difficulty}}
+{\footnotesize\ttfamily int player\+::difficulty}
+
+Bot AI difficulty (ignored when {\ttfamily type==PLAYER}). \mbox{\Hypertarget{structplayer_a6f236b2ceed52b439507ab4019a714a0}\label{structplayer_a6f236b2ceed52b439507ab4019a714a0}} 
+\index{player@{player}!lifes@{lifes}}
+\index{lifes@{lifes}!player@{player}}
+\doxysubsubsection{\texorpdfstring{lifes}{lifes}}
+{\footnotesize\ttfamily int player\+::lifes}
+
+Current life points of the participant. ~\newline
+ \mbox{\Hypertarget{structplayer_a4dca89873ded5e0e054ef019d3d4d6ec}\label{structplayer_a4dca89873ded5e0e054ef019d3d4d6ec}} 
+\index{player@{player}!must\_be\_revealed@{must\_be\_revealed}}
+\index{must\_be\_revealed@{must\_be\_revealed}!player@{player}}
+\doxysubsubsection{\texorpdfstring{must\_be\_revealed}{must\_be\_revealed}}
+{\footnotesize\ttfamily bool player\+::must\+\_\+be\+\_\+revealed}
+
+Forced‑reveal flag coming from card {\itshape 7} effect. \mbox{\Hypertarget{structplayer_adaa14d69b818134c118850afcbc2db2e}\label{structplayer_adaa14d69b818134c118850afcbc2db2e}} 
+\index{player@{player}!name@{name}}
+\index{name@{name}!player@{player}}
+\doxysubsubsection{\texorpdfstring{name}{name}}
+{\footnotesize\ttfamily char player\+::name\mbox{[}16\mbox{]}}
+
+Display name (null‑terminated). ~\newline
+ \mbox{\Hypertarget{structplayer_a676b374894a8d78457084e4b2f5feb32}\label{structplayer_a676b374894a8d78457084e4b2f5feb32}} 
+\index{player@{player}!next@{next}}
+\index{next@{next}!player@{player}}
+\doxysubsubsection{\texorpdfstring{next}{next}}
+{\footnotesize\ttfamily struct \mbox{\hyperlink{structplayer}{player}}$\ast$ player\+::next}
+
+Next player clockwise in the ring. ~\newline
+ \mbox{\Hypertarget{structplayer_a17d8ea0a3d3497d5207024fe4e6c885e}\label{structplayer_a17d8ea0a3d3497d5207024fe4e6c885e}} 
+\index{player@{player}!prev@{prev}}
+\index{prev@{prev}!player@{player}}
+\doxysubsubsection{\texorpdfstring{prev}{prev}}
+{\footnotesize\ttfamily struct \mbox{\hyperlink{structplayer}{player}}$\ast$ player\+::prev}
+
+Previous player counter‑clockwise. ~\newline
+ \mbox{\Hypertarget{structplayer_aa32328a3745efcd7489fb9dd36c2cfb4}\label{structplayer_aa32328a3745efcd7489fb9dd36c2cfb4}} 
+\index{player@{player}!type@{type}}
+\index{type@{type}!player@{player}}
+\doxysubsubsection{\texorpdfstring{type}{type}}
+{\footnotesize\ttfamily int player\+::type}
+
+\mbox{\hyperlink{players_8h_aad83b5ec5f8d43384c666cf26865aaea}{PLAYER}} or \mbox{\hyperlink{players_8h_a8729a567b846ff767c1fbf87fd5725e8}{BOT}}. ~\newline
+ \mbox{\Hypertarget{structplayer_a25d980d42d8d022f1bc44f016daff8b7}\label{structplayer_a25d980d42d8d022f1bc44f016daff8b7}} 
+\index{player@{player}!uncovered@{uncovered}}
+\index{uncovered@{uncovered}!player@{player}}
+\doxysubsubsection{\texorpdfstring{uncovered}{uncovered}}
+{\footnotesize\ttfamily int player\+::uncovered}
+
+Encoded {\itshape face‑up} card. ~\newline
+ 
+
+The documentation for this struct was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+src/logic/player/\mbox{\hyperlink{players_8h}{players.\+h}}\end{DoxyCompactItemize}

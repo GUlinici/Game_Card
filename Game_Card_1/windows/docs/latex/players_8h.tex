@@ -1,0 +1,143 @@
+\hypertarget{players_8h}{}\doxysection{src/logic/player/players.h File Reference}
+\label{players_8h}\index{src/logic/player/players.h@{src/logic/player/players.h}}
+
+
+Public interface for player‑list management and I/O helpers.  
+
+
+{\ttfamily \#include $<$stdbool.\+h$>$}\newline
+Include dependency graph for players.\+h\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=219pt]{players_8h__incl}
+\end{center}
+\end{figure}
+This graph shows which files directly or indirectly include this file\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{players_8h__dep__incl}
+\end{center}
+\end{figure}
+\doxysubsection*{Classes}
+\begin{DoxyCompactItemize}
+\item 
+struct \mbox{\hyperlink{structplayer}{player}}
+\begin{DoxyCompactList}\small\item\em Doubly linked circular‑list node representing either a human player or a bot. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Macros}
+\begin{DoxyCompactItemize}
+\item 
+\#define \mbox{\hyperlink{players_8h_a1c346c944e8204fd06dc057393c7c96d}{MAX\+\_\+\+PLAYERS}}~20
+\item 
+\#define \mbox{\hyperlink{players_8h_aad83b5ec5f8d43384c666cf26865aaea}{PLAYER}}~0
+\item 
+\#define \mbox{\hyperlink{players_8h_a8729a567b846ff767c1fbf87fd5725e8}{BOT}}~1
+\end{DoxyCompactItemize}
+\doxysubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+bool \mbox{\hyperlink{players_8h_a8f2d2e224c6bd89d94e9ecc450b71f32}{check\+\_\+input}} (char $\ast$, int $\ast$)
+\begin{DoxyCompactList}\small\item\em Sanity‑checks numeric CLI input in the inclusive range 0‑20. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{players_8h_a367968e085eba7e7c06aa7b66b189dcc}{add\+\_\+players}} (int $\ast$, int $\ast$)
+\item 
+void \mbox{\hyperlink{players_8h_a03591452ae16a81d868a407dc99e36f5}{add\+\_\+bots}} (int $\ast$, int $\ast$)
+\item 
+void \mbox{\hyperlink{players_8h_ae2a56087f31d925a72a01ef2f39f71e6}{print\+\_\+player}} (struct \mbox{\hyperlink{structplayer}{player}} $\ast$)
+\item 
+void \mbox{\hyperlink{players_8h_ad83ebdaa681bf3779c40df058d56d5d8}{remove\+\_\+players}} (struct \mbox{\hyperlink{structplayer}{player}} $\ast$)
+\end{DoxyCompactItemize}
+\doxysubsection*{Variables}
+\begin{DoxyCompactItemize}
+\item 
+struct \mbox{\hyperlink{structplayer}{player}} $\ast$ \mbox{\hyperlink{players_8h_ac84e6e48f2dc73888a4421867534786a}{list\+Players}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Public interface for player‑list management and I/O helpers. 
+
+
+
+\doxysubsection{Macro Definition Documentation}
+\mbox{\Hypertarget{players_8h_a8729a567b846ff767c1fbf87fd5725e8}\label{players_8h_a8729a567b846ff767c1fbf87fd5725e8}} 
+\index{players.h@{players.h}!BOT@{BOT}}
+\index{BOT@{BOT}!players.h@{players.h}}
+\doxysubsubsection{\texorpdfstring{BOT}{BOT}}
+{\footnotesize\ttfamily \#define BOT~1}
+
+\mbox{\Hypertarget{players_8h_a1c346c944e8204fd06dc057393c7c96d}\label{players_8h_a1c346c944e8204fd06dc057393c7c96d}} 
+\index{players.h@{players.h}!MAX\_PLAYERS@{MAX\_PLAYERS}}
+\index{MAX\_PLAYERS@{MAX\_PLAYERS}!players.h@{players.h}}
+\doxysubsubsection{\texorpdfstring{MAX\_PLAYERS}{MAX\_PLAYERS}}
+{\footnotesize\ttfamily \#define MAX\+\_\+\+PLAYERS~20}
+
+Maximum number of total participants allowed by the game rules. \mbox{\Hypertarget{players_8h_aad83b5ec5f8d43384c666cf26865aaea}\label{players_8h_aad83b5ec5f8d43384c666cf26865aaea}} 
+\index{players.h@{players.h}!PLAYER@{PLAYER}}
+\index{PLAYER@{PLAYER}!players.h@{players.h}}
+\doxysubsubsection{\texorpdfstring{PLAYER}{PLAYER}}
+{\footnotesize\ttfamily \#define PLAYER~0}
+
+Identifiers used in the {\ttfamily type} field of \mbox{\hyperlink{structplayer}{player}}. 
+
+\doxysubsection{Function Documentation}
+\mbox{\Hypertarget{players_8h_a03591452ae16a81d868a407dc99e36f5}\label{players_8h_a03591452ae16a81d868a407dc99e36f5}} 
+\index{players.h@{players.h}!add\_bots@{add\_bots}}
+\index{add\_bots@{add\_bots}!players.h@{players.h}}
+\doxysubsubsection{\texorpdfstring{add\_bots()}{add\_bots()}}
+{\footnotesize\ttfamily void add\+\_\+bots (\begin{DoxyParamCaption}\item[{int $\ast$}]{n\+Bots,  }\item[{int $\ast$}]{life\+Players }\end{DoxyParamCaption})}
+
+\mbox{\Hypertarget{players_8h_a367968e085eba7e7c06aa7b66b189dcc}\label{players_8h_a367968e085eba7e7c06aa7b66b189dcc}} 
+\index{players.h@{players.h}!add\_players@{add\_players}}
+\index{add\_players@{add\_players}!players.h@{players.h}}
+\doxysubsubsection{\texorpdfstring{add\_players()}{add\_players()}}
+{\footnotesize\ttfamily void add\+\_\+players (\begin{DoxyParamCaption}\item[{int $\ast$}]{n\+Players,  }\item[{int $\ast$}]{life\+Players }\end{DoxyParamCaption})}
+
+\mbox{\Hypertarget{players_8h_a8f2d2e224c6bd89d94e9ecc450b71f32}\label{players_8h_a8f2d2e224c6bd89d94e9ecc450b71f32}} 
+\index{players.h@{players.h}!check\_input@{check\_input}}
+\index{check\_input@{check\_input}!players.h@{players.h}}
+\doxysubsubsection{\texorpdfstring{check\_input()}{check\_input()}}
+{\footnotesize\ttfamily bool check\+\_\+input (\begin{DoxyParamCaption}\item[{char $\ast$}]{input,  }\item[{int $\ast$}]{converted }\end{DoxyParamCaption})}
+
+
+
+Sanity‑checks numeric CLI input in the inclusive range 0‑20. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em input} & Null‑terminated string read from {\ttfamily stdin}. \\
+\hline
+{\em converted} & Output parameter receiving the parsed integer. \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyRetVals}{Return values}
+{\em true} & Input is numeric and within range. \\
+\hline
+{\em false} & Otherwise – the function prints an explanatory message. \\
+\hline
+\end{DoxyRetVals}
+\mbox{\Hypertarget{players_8h_ae2a56087f31d925a72a01ef2f39f71e6}\label{players_8h_ae2a56087f31d925a72a01ef2f39f71e6}} 
+\index{players.h@{players.h}!print\_player@{print\_player}}
+\index{print\_player@{print\_player}!players.h@{players.h}}
+\doxysubsubsection{\texorpdfstring{print\_player()}{print\_player()}}
+{\footnotesize\ttfamily void print\+\_\+player (\begin{DoxyParamCaption}\item[{struct \mbox{\hyperlink{structplayer}{player}} $\ast$}]{node }\end{DoxyParamCaption})}
+
+\mbox{\Hypertarget{players_8h_ad83ebdaa681bf3779c40df058d56d5d8}\label{players_8h_ad83ebdaa681bf3779c40df058d56d5d8}} 
+\index{players.h@{players.h}!remove\_players@{remove\_players}}
+\index{remove\_players@{remove\_players}!players.h@{players.h}}
+\doxysubsubsection{\texorpdfstring{remove\_players()}{remove\_players()}}
+{\footnotesize\ttfamily void remove\+\_\+players (\begin{DoxyParamCaption}\item[{struct \mbox{\hyperlink{structplayer}{player}} $\ast$}]{head }\end{DoxyParamCaption})}
+
+
+
+\doxysubsection{Variable Documentation}
+\mbox{\Hypertarget{players_8h_ac84e6e48f2dc73888a4421867534786a}\label{players_8h_ac84e6e48f2dc73888a4421867534786a}} 
+\index{players.h@{players.h}!listPlayers@{listPlayers}}
+\index{listPlayers@{listPlayers}!players.h@{players.h}}
+\doxysubsubsection{\texorpdfstring{listPlayers}{listPlayers}}
+{\footnotesize\ttfamily struct \mbox{\hyperlink{structplayer}{player}}$\ast$ list\+Players\hspace{0.3cm}{\ttfamily [extern]}}
+
+Head of the circular list – initialised by {\ttfamily \mbox{\hyperlink{main_8c_a840291bc02cba5474a4cb46a9b9566fe}{main()}}}. 

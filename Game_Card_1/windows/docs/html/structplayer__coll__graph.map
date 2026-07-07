@@ -1,0 +1,3 @@
+<map id="player" name="player">
+<area shape="rect" id="node1" title="Doubly linked circular‑list node representing either a human player or a bot." alt="" coords="5,7,68,33"/>
+</map>

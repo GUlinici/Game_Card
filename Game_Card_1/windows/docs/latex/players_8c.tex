@@ -1,0 +1,104 @@
+\hypertarget{players_8c}{}\doxysection{src/logic/player/players.c File Reference}
+\label{players_8c}\index{src/logic/player/players.c@{src/logic/player/players.c}}
+
+
+Creation, insertion, printing and removal of players in a circular list.  
+
+
+{\ttfamily \#include $<$stdlib.\+h$>$}\newline
+{\ttfamily \#include $<$stdio.\+h$>$}\newline
+{\ttfamily \#include $<$string.\+h$>$}\newline
+{\ttfamily \#include \char`\"{}./players.\+h\char`\"{}}\newline
+{\ttfamily \#include \char`\"{}./../card/cards.\+h\char`\"{}}\newline
+{\ttfamily \#include \char`\"{}./../../custom\+Colors.\+h\char`\"{}}\newline
+Include dependency graph for players.\+c\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{players_8c__incl}
+\end{center}
+\end{figure}
+\doxysubsection*{Macros}
+\begin{DoxyCompactItemize}
+\item 
+\#define \mbox{\hyperlink{players_8c_a52ade274f7ae5b6abfe8ff274136e000}{MAX\+\_\+\+SIZE\+\_\+\+PLAYER\+\_\+\+NAME}}~16
+\end{DoxyCompactItemize}
+\doxysubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+bool \mbox{\hyperlink{players_8c_a8ae9bfada4e4bfd46176abcfdd3a5afb}{check\+\_\+input}} (char $\ast$input, int $\ast$converted)
+\begin{DoxyCompactList}\small\item\em Sanity‑checks numeric CLI input in the inclusive range 0‑20. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{players_8c_ad8827bb81e5933c15418a528f2f94bf8}{add\+\_\+players}} (int $\ast$n\+Players, int $\ast$life\+Players)
+\item 
+void \mbox{\hyperlink{players_8c_a93637a43d97274610424435f7f461143}{add\+\_\+bots}} (int $\ast$n\+Bots, int $\ast$life\+Players)
+\item 
+void \mbox{\hyperlink{players_8c_a46d61687c70b94a441bee7df10eda4d9}{print\+\_\+player}} (struct \mbox{\hyperlink{structplayer}{player}} $\ast$node)
+\item 
+void \mbox{\hyperlink{players_8c_a670cc1cc9189db5f790456a051de7f2a}{remove\+\_\+players}} (struct \mbox{\hyperlink{structplayer}{player}} $\ast$head)
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Creation, insertion, printing and removal of players in a circular list. 
+
+
+
+\doxysubsection{Macro Definition Documentation}
+\mbox{\Hypertarget{players_8c_a52ade274f7ae5b6abfe8ff274136e000}\label{players_8c_a52ade274f7ae5b6abfe8ff274136e000}} 
+\index{players.c@{players.c}!MAX\_SIZE\_PLAYER\_NAME@{MAX\_SIZE\_PLAYER\_NAME}}
+\index{MAX\_SIZE\_PLAYER\_NAME@{MAX\_SIZE\_PLAYER\_NAME}!players.c@{players.c}}
+\doxysubsubsection{\texorpdfstring{MAX\_SIZE\_PLAYER\_NAME}{MAX\_SIZE\_PLAYER\_NAME}}
+{\footnotesize\ttfamily \#define MAX\+\_\+\+SIZE\+\_\+\+PLAYER\+\_\+\+NAME~16}
+
+
+
+\doxysubsection{Function Documentation}
+\mbox{\Hypertarget{players_8c_a93637a43d97274610424435f7f461143}\label{players_8c_a93637a43d97274610424435f7f461143}} 
+\index{players.c@{players.c}!add\_bots@{add\_bots}}
+\index{add\_bots@{add\_bots}!players.c@{players.c}}
+\doxysubsubsection{\texorpdfstring{add\_bots()}{add\_bots()}}
+{\footnotesize\ttfamily void add\+\_\+bots (\begin{DoxyParamCaption}\item[{int $\ast$}]{n\+Bots,  }\item[{int $\ast$}]{life\+Players }\end{DoxyParamCaption})}
+
+\mbox{\Hypertarget{players_8c_ad8827bb81e5933c15418a528f2f94bf8}\label{players_8c_ad8827bb81e5933c15418a528f2f94bf8}} 
+\index{players.c@{players.c}!add\_players@{add\_players}}
+\index{add\_players@{add\_players}!players.c@{players.c}}
+\doxysubsubsection{\texorpdfstring{add\_players()}{add\_players()}}
+{\footnotesize\ttfamily void add\+\_\+players (\begin{DoxyParamCaption}\item[{int $\ast$}]{n\+Players,  }\item[{int $\ast$}]{life\+Players }\end{DoxyParamCaption})}
+
+\mbox{\Hypertarget{players_8c_a8ae9bfada4e4bfd46176abcfdd3a5afb}\label{players_8c_a8ae9bfada4e4bfd46176abcfdd3a5afb}} 
+\index{players.c@{players.c}!check\_input@{check\_input}}
+\index{check\_input@{check\_input}!players.c@{players.c}}
+\doxysubsubsection{\texorpdfstring{check\_input()}{check\_input()}}
+{\footnotesize\ttfamily bool check\+\_\+input (\begin{DoxyParamCaption}\item[{char $\ast$}]{input,  }\item[{int $\ast$}]{converted }\end{DoxyParamCaption})}
+
+
+
+Sanity‑checks numeric CLI input in the inclusive range 0‑20. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em input} & Null‑terminated string read from {\ttfamily stdin}. \\
+\hline
+{\em converted} & Output parameter receiving the parsed integer. \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyRetVals}{Return values}
+{\em true} & Input is numeric and within range. \\
+\hline
+{\em false} & Otherwise – the function prints an explanatory message. \\
+\hline
+\end{DoxyRetVals}
+\mbox{\Hypertarget{players_8c_a46d61687c70b94a441bee7df10eda4d9}\label{players_8c_a46d61687c70b94a441bee7df10eda4d9}} 
+\index{players.c@{players.c}!print\_player@{print\_player}}
+\index{print\_player@{print\_player}!players.c@{players.c}}
+\doxysubsubsection{\texorpdfstring{print\_player()}{print\_player()}}
+{\footnotesize\ttfamily void print\+\_\+player (\begin{DoxyParamCaption}\item[{struct \mbox{\hyperlink{structplayer}{player}} $\ast$}]{node }\end{DoxyParamCaption})}
+
+\mbox{\Hypertarget{players_8c_a670cc1cc9189db5f790456a051de7f2a}\label{players_8c_a670cc1cc9189db5f790456a051de7f2a}} 
+\index{players.c@{players.c}!remove\_players@{remove\_players}}
+\index{remove\_players@{remove\_players}!players.c@{players.c}}
+\doxysubsubsection{\texorpdfstring{remove\_players()}{remove\_players()}}
+{\footnotesize\ttfamily void remove\+\_\+players (\begin{DoxyParamCaption}\item[{struct \mbox{\hyperlink{structplayer}{player}} $\ast$}]{head }\end{DoxyParamCaption})}
+

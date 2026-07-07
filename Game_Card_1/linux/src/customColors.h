@@ -1,0 +1,44 @@
+#ifndef _CUSTOM_COLORS_H_
+#define _CUSTOM_COLORS_H_ 1
+
+
+#define ANSI_RESET     "0"
+
+#define ANSI_BLACK     "30"
+#define ANSI_RED       "31"
+#define ANSI_GREEN     "32"
+#define ANSI_YELLOW    "33"
+#define ANSI_BLUE      "34"
+#define ANSI_MAGENTA   "35"
+#define ANSI_CYAN      "36"
+#define ANSI_WHITE     "37"
+
+#define ANSI_BRIGHT_BLACK     "90"
+#define ANSI_BRIGHT_RED       "91"
+#define ANSI_BRIGHT_GREEN     "92"
+#define ANSI_BRIGHT_YELLOW    "93"
+#define ANSI_BRIGHT_BLUE      "94"
+#define ANSI_BRIGHT_MAGENTA   "95"
+#define ANSI_BRIGHT_CYAN      "96"
+#define ANSI_BRIGHT_WHITE     "97"
+
+#define ANSI_BLACK_BACKGROUND     "40"
+#define ANSI_RED_BACKGROUND       "41"
+#define ANSI_GREEN_BACKGROUND     "42"
+#define ANSI_YELLOW_BACKGROUND    "43"
+#define ANSI_BLUE_BACKGROUND      "44"
+#define ANSI_MAGENTA_BACKGROUND   "45"
+#define ANSI_CYAN_BACKGROUND      "46"
+#define ANSI_WHITE_BACKGROUND     "47"
+
+#define ANSI_BRIGHT_BLACK_BACKGROUND     "100"
+#define ANSI_BRIGHT_RED_BACKGROUND       "101"
+#define ANSI_BRIGHT_GREEN_BACKGROUND     "102"
+#define ANSI_BRIGHT_YELLOW_BACKGROUND    "103"
+#define ANSI_BRIGHT_BLUE_BACKGROUND      "104"
+#define ANSI_BRIGHT_MAGENTA_BACKGROUND   "105"
+#define ANSI_BRIGHT_CYAN_BACKGROUND      "106"
+#define ANSI_BRIGHT_WHITE_BACKGROUND     "107"
+
+
+#endif /* _CUSTOM_COLORS_H_ */

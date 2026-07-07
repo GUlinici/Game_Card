@@ -1,0 +1,97 @@
+\hypertarget{bot_8h}{}\doxysection{src/logic/bot/bot.h File Reference}
+\label{bot_8h}\index{src/logic/bot/bot.h@{src/logic/bot/bot.h}}
+
+
+Bot decision engine.  
+
+
+{\ttfamily \#include \char`\"{}./../card/cards.\+h\char`\"{}}\newline
+Include dependency graph for bot.\+h\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=190pt]{bot_8h__incl}
+\end{center}
+\end{figure}
+This graph shows which files directly or indirectly include this file\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=268pt]{bot_8h__dep__incl}
+\end{center}
+\end{figure}
+\doxysubsection*{Macros}
+\begin{DoxyCompactItemize}
+\item 
+\#define \mbox{\hyperlink{bot_8h_a5ef980ffefc7ade247ed8e30f8aea2ae}{EASY\+\_\+\+DIFFICULTY}}~1
+\item 
+\#define \mbox{\hyperlink{bot_8h_a1af2976c7d0162d8330ea40ae65af4d7}{NORMAL\+\_\+\+DIFFICULTY}}~2
+\item 
+\#define \mbox{\hyperlink{bot_8h_ad0674f64b50af1577591b77f16e1c6de}{HARD\+\_\+\+DIFFICULTY}}~3
+\end{DoxyCompactItemize}
+\doxysubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+bool \mbox{\hyperlink{bot_8h_a3063b55cc8e29774720d689b13d3c2ac}{bot\+Think}} (int $\ast$, int $\ast$, int $\ast$, int $\ast$)
+\begin{DoxyCompactList}\small\item\em Decides whether a bot should reveal/activate its covered card. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Bot decision engine. 
+
+
+
+\doxysubsection{Macro Definition Documentation}
+\mbox{\Hypertarget{bot_8h_a5ef980ffefc7ade247ed8e30f8aea2ae}\label{bot_8h_a5ef980ffefc7ade247ed8e30f8aea2ae}} 
+\index{bot.h@{bot.h}!EASY\_DIFFICULTY@{EASY\_DIFFICULTY}}
+\index{EASY\_DIFFICULTY@{EASY\_DIFFICULTY}!bot.h@{bot.h}}
+\doxysubsubsection{\texorpdfstring{EASY\_DIFFICULTY}{EASY\_DIFFICULTY}}
+{\footnotesize\ttfamily \#define EASY\+\_\+\+DIFFICULTY~1}
+
+bots help the players to win. \mbox{\Hypertarget{bot_8h_ad0674f64b50af1577591b77f16e1c6de}\label{bot_8h_ad0674f64b50af1577591b77f16e1c6de}} 
+\index{bot.h@{bot.h}!HARD\_DIFFICULTY@{HARD\_DIFFICULTY}}
+\index{HARD\_DIFFICULTY@{HARD\_DIFFICULTY}!bot.h@{bot.h}}
+\doxysubsubsection{\texorpdfstring{HARD\_DIFFICULTY}{HARD\_DIFFICULTY}}
+{\footnotesize\ttfamily \#define HARD\+\_\+\+DIFFICULTY~3}
+
+bots try hard to win ~\newline
+ \mbox{\Hypertarget{bot_8h_a1af2976c7d0162d8330ea40ae65af4d7}\label{bot_8h_a1af2976c7d0162d8330ea40ae65af4d7}} 
+\index{bot.h@{bot.h}!NORMAL\_DIFFICULTY@{NORMAL\_DIFFICULTY}}
+\index{NORMAL\_DIFFICULTY@{NORMAL\_DIFFICULTY}!bot.h@{bot.h}}
+\doxysubsubsection{\texorpdfstring{NORMAL\_DIFFICULTY}{NORMAL\_DIFFICULTY}}
+{\footnotesize\ttfamily \#define NORMAL\+\_\+\+DIFFICULTY~2}
+
+bots try to win ~\newline
+ 
+
+\doxysubsection{Function Documentation}
+\mbox{\Hypertarget{bot_8h_a3063b55cc8e29774720d689b13d3c2ac}\label{bot_8h_a3063b55cc8e29774720d689b13d3c2ac}} 
+\index{bot.h@{bot.h}!botThink@{botThink}}
+\index{botThink@{botThink}!bot.h@{bot.h}}
+\doxysubsubsection{\texorpdfstring{botThink()}{botThink()}}
+{\footnotesize\ttfamily bool bot\+Think (\begin{DoxyParamCaption}\item[{int $\ast$}]{card,  }\item[{int $\ast$}]{difficulty,  }\item[{int $\ast$}]{bot\+Hp,  }\item[{int $\ast$}]{lifes\+\_\+on\+\_\+field }\end{DoxyParamCaption})}
+
+
+
+Decides whether a bot should reveal/activate its covered card. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em card} & Pointer to covered card value. \\
+\hline
+{\em difficulty} & Pointer to bot difficulty (EASY/\+NORMAL/\+HARD). \\
+\hline
+{\em bot\+Hp} & Pointer to bot current life total. \\
+\hline
+{\em lifes\+\_\+on\+\_\+field} & Pointer to shared life points on the table.\\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyRetVals}{Return values}
+{\em true} & The bot will activate the card. \\
+\hline
+{\em false} & The bot keeps the card covered. \\
+\hline
+\end{DoxyRetVals}

@@ -1,0 +1,15 @@
+# build/
+objects/*.o
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+
+# Doxygen output
+docs/html/
+docs/latex/
+```

@@ -1,0 +1,5 @@
+<map id="src/logic/bot/bot.h" name="src/logic/bot/bot.h">
+<area shape="rect" id="node1" title="Bot decision engine." alt="" coords="73,5,211,32"/>
+<area shape="rect" id="node2" href="$bot_8c.html" title="Simple rule&#45;based AI for deciding whether to play the covered card." alt="" coords="5,80,143,107"/>
+<area shape="rect" id="node3" href="$main_8c.html" title=" " alt="" coords="167,80,256,107"/>
+</map>

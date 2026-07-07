@@ -1,0 +1,10 @@
+<map id="src/logic/player/players.c" name="src/logic/player/players.c">
+<area shape="rect" id="node1" title="Creation, insertion, printing and removal of players in a circular list." alt="" coords="171,5,355,32"/>
+<area shape="rect" id="node2" title=" " alt="" coords="5,80,76,107"/>
+<area shape="rect" id="node3" title=" " alt="" coords="101,80,167,107"/>
+<area shape="rect" id="node4" title=" " alt="" coords="192,80,263,107"/>
+<area shape="rect" id="node5" href="$players_8h.html" title="Public interface for player‑list management and I/O helpers." alt="" coords="305,155,395,181"/>
+<area shape="rect" id="node7" href="$cards_8h.html" title="Deck utilities, card I/O and in‑game effects." alt="" coords="339,80,460,107"/>
+<area shape="rect" id="node8" href="$customColors_8h.html" title=" " alt="" coords="485,80,639,107"/>
+<area shape="rect" id="node6" title=" " alt="" coords="309,229,391,256"/>
+</map>

@@ -1,0 +1,9 @@
+<map id="src/logic/card/cards.c" name="src/logic/card/cards.c">
+<area shape="rect" id="node1" title="Implementation of deck utilities and card effects." alt="" coords="162,5,321,32"/>
+<area shape="rect" id="node2" title=" " alt="" coords="5,80,72,107"/>
+<area shape="rect" id="node3" title=" " alt="" coords="97,80,167,107"/>
+<area shape="rect" id="node4" title=" " alt="" coords="219,229,301,256"/>
+<area shape="rect" id="node5" href="$cards_8h.html" title="Deck utilities, card I/O and in‑game effects." alt="" coords="243,80,312,107"/>
+<area shape="rect" id="node6" href="$players_8h.html" title="Public interface for player‑list management and I/O helpers." alt="" coords="243,155,389,181"/>
+<area shape="rect" id="node7" href="$customColors_8h.html" title=" " alt="" coords="387,80,541,107"/>
+</map>

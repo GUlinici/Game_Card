@@ -1,0 +1,9 @@
+<map id="src/logic/player/players.h" name="src/logic/player/players.h">
+<area shape="rect" id="node1" title="Public interface for player‑list management and I/O helpers." alt="" coords="213,5,398,32"/>
+<area shape="rect" id="node2" href="$bot_8c.html" title="Simple rule&#45;based AI for deciding whether to play the covered card." alt="" coords="47,229,185,256"/>
+<area shape="rect" id="node3" href="$cards_8c.html" title="Implementation of deck utilities and card effects." alt="" coords="23,155,182,181"/>
+<area shape="rect" id="node4" href="$cards_8h.html" title="Deck utilities, card I/O and in‑game effects." alt="" coords="226,80,385,107"/>
+<area shape="rect" id="node6" href="$main_8c.html" title=" " alt="" coords="338,229,427,256"/>
+<area shape="rect" id="node7" href="$players_8c.html" title="Creation, insertion, printing and removal of players in a circular list." alt="" coords="420,155,604,181"/>
+<area shape="rect" id="node5" href="$bot_8h.html" title="Bot decision engine." alt="" coords="207,155,345,181"/>
+</map>

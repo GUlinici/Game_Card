@@ -1,0 +1,6 @@
+<map id="src/logic/bot/bot.h" name="src/logic/bot/bot.h">
+<area shape="rect" id="node1" title="Bot decision engine." alt="" coords="9,5,148,32"/>
+<area shape="rect" id="node2" href="$cards_8h.html" title="Deck utilities, card I/O and in‑game effects." alt="" coords="18,80,139,107"/>
+<area shape="rect" id="node3" href="$players_8h.html" title="Public interface for player‑list management and I/O helpers." alt="" coords="5,155,152,181"/>
+<area shape="rect" id="node4" title=" " alt="" coords="37,229,120,256"/>
+</map>

@@ -1,0 +1,10 @@
+<map id="src/logic/bot/bot.c" name="src/logic/bot/bot.c">
+<area shape="rect" id="node1" title="Simple rule&#45;based AI for deciding whether to play the covered card." alt="" coords="187,5,325,32"/>
+<area shape="rect" id="node2" title=" " alt="" coords="5,80,72,107"/>
+<area shape="rect" id="node3" title=" " alt="" coords="96,80,160,107"/>
+<area shape="rect" id="node4" title=" " alt="" coords="185,80,255,107"/>
+<area shape="rect" id="node5" title=" " alt="" coords="307,304,389,331"/>
+<area shape="rect" id="node6" href="$bot_8h.html" title="Bot decision engine." alt="" coords="346,80,409,107"/>
+<area shape="rect" id="node8" href="$players_8h.html" title="Public interface for player‑list management and I/O helpers." alt="" coords="331,229,477,256"/>
+<area shape="rect" id="node7" href="$cards_8h.html" title="Deck utilities, card I/O and in‑game effects." alt="" coords="331,155,453,181"/>
+</map>
